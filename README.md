@@ -11,6 +11,10 @@ A simple Task Manager built with **React + TailwindCSS** that supports:
 
 ---
 
+https://github.com/user-attachments/assets/47a3b645-8e2c-4d3e-aae2-97892d2d1832
+
+
+
 ## 🚀 Tech Stack
 
 - **Vite + React**
